@@ -1,0 +1,14 @@
+*{ margin: 0; padding: 0; text-decoration: none;}
+
+#main_h1{ text-align: center; padding-top: 100px;}
+
+.nav_layout{ width: 100%; height: 50px; position: absolute; background: #eee; z-index: 100; text-align: right; padding-top: 15px;}
+.nav_link {margin: 50px; }
+
+.top_div {  width: 100%; min-height: 100vh; background: #888888;   position : relative;}
+
+
+.login_div {width: 500px; background-color: white; min-height: 80vh; position: absolute; top: 15vh; left: 35%;}
+.login_div > h2 { text-align: center; padding-top: 20%;}
+
+.kakao_btn { border: none; background-color: #ffffff00; padding-top: 20%; padding-left: 20%;}
